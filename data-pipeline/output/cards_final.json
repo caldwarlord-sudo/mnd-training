@@ -8104,7 +8104,7 @@
     "effects": [
       {
         "name": "Blur",
-        "text": "If your Magi is Nar or Naroom, you may play Wasperine Stalker at the beginning of your Attack step. If you do, Wasperine Stalker can and must attack Magi directly this turn. When you play Wasperne Stalker, add two energy to it if your Magi is Woot!.\n"
+        "text": "If your Magi is Nar or Naroom, you may play Wasperine Stalker at the beginning of your Attack step. If you do, Wasperine Stalker can and must attack Magi directly this turn. When you play Wasperine Stalker, add two energy to it if your Magi is Woot!.\n"
       }
     ],
     "powers": [],
@@ -10266,7 +10266,7 @@
     "effects": [
       {
         "name": "Blur",
-        "text": "If your Magi is Nar or Naroom, you may play Wasperine Stalker at the beginning of your Attack step. If you do, Wasperine Stalker can and must attack Magi directly this turn. When you play Wasperne Stalker, add two energy to it if your Magi is Woot!.\n"
+        "text": "If your Magi is Nar or Naroom, you may play Wasperine Stalker at the beginning of your Attack step. If you do, Wasperine Stalker can and must attack Magi directly this turn. When you play Wasperine Stalker, add two energy to it if your Magi is Woot!.\n"
       }
     ],
     "powers": [],
@@ -10738,7 +10738,7 @@
         "text": "If you have a Hyren in play, add one energy to each of your Sarazen in play.\n"
       },
       {
-        "name": "Strength",
+        "name": "Strength in Union",
         "text": "If you have at least two Sarazens in play, draw a card.\n"
       }
     ],
@@ -12159,7 +12159,7 @@
         "text": "If you have a Hyren in play, add one energy to each of your Sarazen in play.\n"
       },
       {
-        "name": "Strength",
+        "name": "Strength in Union",
         "text": "If you have at least two Sarazens in play, draw a card.\n"
       }
     ],
@@ -19241,7 +19241,7 @@
     "starting_magi": null,
     "effects": [
       {
-        "name": "Betrayal",
+        "name": "Betrayed",
         "text": "Your Creatures lose one extra energy in attacks with Core Creatures.\n"
       }
     ],
@@ -28174,7 +28174,7 @@
     "powers": [
       {
         "cost": 4,
-        "name": "Earthbound",
+        "name": "Earthbond",
         "text": "Choose any Magi in play. Add six energy to the chosen Magi.\n"
       }
     ],
@@ -30502,6 +30502,7 @@
     "energize": 6,
     "starting": [
       "Borgor",
+      "Gorath",
       "Feet of Stone",
       "Vaporize"
     ],
@@ -31892,7 +31893,7 @@
       {
         "cost": 5,
         "name": "Squeeze",
-        "text": "Choose any one opposing Creature. Move hald of the chosen Creature's energy (rounded up) to your Magi.\n"
+        "text": "Choose any one opposing Creature. Move half of the chosen Creature's energy (rounded up) to your Magi.\n"
       }
     ],
     "text": "Kybar's Teeth Shadow Magi may play Stone Quor.",
@@ -31981,7 +31982,7 @@
     "effects": [
       {
         "name": "Windchill",
-        "text": "At the beginning of your turn, if your smallest Creature in play is larger than the largest opposing Creature in play, add for energy to your Magi.\n"
+        "text": "At the beginning of your turn, if your smallest Creature in play is larger than the largest opposing Creature in play, add four energy to your Magi.\n"
       }
     ],
     "powers": [],
@@ -32068,6 +32069,10 @@
       {
         "name": "Rolling Stones",
         "text": "At the beginning of your turn, if your largest Creature in play is smaller than the smallest opposing Creature in play, all opposing Creatures in play lose one energy.\n"
+      },
+      {
+        "name": "Invulnerability",
+        "text": "Yebed loses one less energy from attacks.\n"
       }
     ],
     "powers": [],
@@ -37971,7 +37976,7 @@
     "starting_magi": null,
     "effects": [
       {
-        "name": "Congregrate",
+        "name": "Congregate",
         "text": "As you play Spray Narth, if you have at least two Creatures in play, one of which is Arderial and another one of which is Orothe, ignore Spray Narth's cost. You can only play one Spray Narth in this way per turn.",
         "errata": {
           "applied": true,
@@ -43474,7 +43479,7 @@
     "starting_magi": null,
     "effects": [
       {
-        "name": "True Gift",
+        "name": "True Grit",
         "text": "Kyg'n is not defeated, even if he has no energy or Creatures in play, until he is directly attacked.\n"
       },
       {
@@ -52977,7 +52982,7 @@
     "powers": [
       {
         "cost": 1,
-        "name": "Lie Channel",
+        "name": "Life Channel",
         "text": "Discard Paralit from play. Add five energy to your Magi. Discard one energy from each of your Creatures in play.\n"
       }
     ],
@@ -55122,7 +55127,7 @@
     "powers": [
       {
         "name": "Energy Boost",
-        "text": "Roll one die. 1, 2, or 3 = Your opponents add one energy to each of their Creatures in play. 4 or 5 - Choose any one Creature in play. Add two energy to the chosen Creature. 6 = Chose any one Creature in play. Add four energy to the chosen Creature.",
+        "text": "Roll one die. 1, 2, or 3 = Your opponents add one energy to each of their Creatures in play. 4 or 5 - Choose any one Creature in play. Add two energy to the chosen Creature. 6 = Choose any one Creature in play. Add four energy to the chosen Creature.",
         "errata": {
           "applied": true,
           "previous_text": "Roll one die.\n1, 2, or 3 = Your opponents add one energy\nto each of their Creatures in play.\n4 or 5 = Choose any one Creature in play.\nAdd two energy to the chosen Creature.\n6 = Choose any one Creature in play.\nAdd four energy to the chosen Creature.\n",
@@ -65347,7 +65352,7 @@
     "powers": [
       {
         "name": "Energy Boost",
-        "text": "Roll one die. 1, 2, or 3 = Your opponents add one energy to each of their Creatures in play. 4 or 5 - Choose any one Creature in play. Add two energy to the chosen Creature. 6 = Chose any one Creature in play. Add four energy to the chosen Creature.",
+        "text": "Roll one die. 1, 2, or 3 = Your opponents add one energy to each of their Creatures in play. 4 or 5 - Choose any one Creature in play. Add two energy to the chosen Creature. 6 = Choose any one Creature in play. Add four energy to the chosen Creature.",
         "errata": {
           "applied": true,
           "previous_text": "Roll one die.\n1, 2, or 3 = Your opponents add one energy\nto each of their Creatures in play.\n4 or 5 = Choose any one Creature in play.\nAdd two energy to the chosen Creature.\n6 = Choose any one Creature in play.\nAdd four energy to the chosen Creature.\n",
@@ -75859,7 +75864,7 @@
     "starting_magi": null,
     "effects": [
       {
-        "name": "Betrayal",
+        "name": "Betrayed",
         "text": "Your Creatures lose one extra energy in attacks with Core Creatures.\n"
       }
     ],
@@ -77505,7 +77510,7 @@
     "starting_magi": null,
     "effects": [
       {
-        "name": "Betrayal",
+        "name": "Betrayed",
         "text": "Your Creatures lose one extra energy in attacks with Core Creatures.\n"
       }
     ],
@@ -80794,7 +80799,7 @@
     "starting_magi": null,
     "effects": [
       {
-        "name": "Congregrate",
+        "name": "Congregate",
         "text": "As you play Spray Narth, if you have at least two Creatures in play, one of which is Arderial and another one of which is Orothe, ignore Spray Narth's cost. You can only play one Spray Narth in this way per turn.",
         "errata": {
           "applied": true,

@@ -13873,7 +13873,7 @@ registerCardEffect("Ainjer", {
 // src/cardEffects/paralit.ts
 registerCardEffect("Paralit", {
   resolvePower: (ctx) => {
-    if (ctx.powerName !== "Lie Channel") return;
+    if (ctx.powerName !== "Life Channel") return;
     discardFromPlay(ctx.state, ctx.cardDb, ctx.controllingPlayer, ctx.source.instanceId, void 0, void 0, ctx.rng);
     if (ctx.controllingPlayer.activeMagi) {
       addEnergy(ctx.state, ctx.cardDb, ctx.controllingPlayer.activeMagi, 5, "power");
@@ -16440,7 +16440,7 @@ registerCardEffect("Shadow Bones", {
 registerCardEffect("Crystal Jile", {
   powerTargets: (state) => allMagiInPlay(state),
   resolvePower: (ctx) => {
-    if (ctx.powerName !== "Earthbound") return;
+    if (ctx.powerName !== "Earthbond") return;
     if (ctx.chosenTargetId === void 0) return;
     const target = findCreatureOrMagiById(ctx.state, ctx.chosenTargetId);
     if (!target || ctx.cardDb.get(target.definitionKey)?.card_type !== "Magi") return;
@@ -16692,7 +16692,7 @@ registerCardEffect("Sarazen Keeper", {
           addEnergy(ctx.state, ctx.cardDb, creature, 1, "power");
         }
       }
-    } else if (ctx.powerName === "Strength") {
+    } else if (ctx.powerName === "Strength in Union") {
       const sarazenCount = own.filter((c2) => ctx.cardDb.get(c2.definitionKey)?.name.includes("Sarazen")).length;
       if (sarazenCount < 2) return;
       drawCards(ctx.state, ctx.cardDb, ctx.controllingPlayer, 1);
@@ -23413,6 +23413,12 @@ registerCardEffect("Xamf", {
 
 // src/cardEffects/yebed.ts
 registerCardEffect("Yebed", {
+  // Two named Effects, one hook each, so a Taglat-copied 'Invulnerability' fires only the combat
+  // reduction and a copied 'Rolling Stones' only the turn-start sweep (same shape as rockSilth.ts).
+  effectHooks: {
+    "Rolling Stones": ["onOwnTurnStart"],
+    Invulnerability: ["onAttack"]
+  },
   onOwnTurnStart: (state, cardDb, self) => {
     const own = creaturesControlledBy(state, cardDb, self.controllerId);
     if (own.length === 0) return;
@@ -23424,7 +23430,8 @@ registerCardEffect("Yebed", {
     for (const creature of opposing) {
       discardEnergy(state, cardDb, creature, 1, "effect");
     }
-  }
+  },
+  onAttack: (ctx, self) => applyInvulnerability(ctx, self, 1)
 });
 
 // src/cardEffects/nodj.ts
@@ -30459,13 +30466,13 @@ function storedTargetMagiId(self) {
 }
 registerCardEffect("Kyg'n", {
   // Per-Effect hook narrowing (C3 Q2, 2026-08-12: Taglat). Kyg'n's only NAMED Effect is
-  // True Gift (the immunity-until-directly-attacked defeat gate on `customDefeatCondition`).
+  // True Grit (the immunity-until-directly-attacked defeat gate on `customDefeatCondition`).
   // The second printed Effect has `name: null` in the DB (energize-rate boost by opposing
   // Magi's Creatures), so per the audit convention it isn't listed here -- a Taglat grant
   // can only target named Effects, and no map entry means the unnamed hooks stay dormant on
   // a narrowed grant (which is the correct printed-text reading).
   effectHooks: {
-    "True Gift": ["customDefeatCondition"]
+    "True Grit": ["customDefeatCondition"]
   },
   customDefeatCondition: (state, cardDb, magi, ownCreatures4) => {
     if (!magi.tags.has(EVER_ATTACKED_MAGI_DIRECTLY)) return false;
